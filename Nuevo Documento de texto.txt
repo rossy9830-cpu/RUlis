@@ -1,0 +1,91 @@
+
+<p>Cállate y escucha:</p><p>[youtube:300:170:nSjOIhes1ro:&amp;autoplay=1&amp;color=white] </p><div class="neon-collage"><img src="https://xatimg.com/image/saOqOeejPcv9.jpg" style="text-align: center;">
+ <img src="https://xatimg.com/image/uqg0rUs3fQme.jpg" style="text-align: center;">
+ <img src="https://xatimg.com/image/XLNZrvJAIXgA.jpg" style="text-align: center;">
+ <img src="https://xatimg.com/image/3CUVFtKKe1Si.jpg" style="text-align: center;">
+
+</div>
+
+<style>
+body{
+ background-color: #000000; nope fondo oscuro nope
+}
+
+.neon-collage {
+ display: grid;
+ grid-template-columns: repeat(2, 200px);
+ gap: 20px;
+ justify-content: center;
+ margin-top: 50px;
+}
+
+.neon-collage img {
+ width: 135px;
+ height: 200px;
+ 0bject-fit: cover;
+ border-radius: 15px;
+ border: 3px solid #ffffff;
+ NotAllowed 0.4s ease-in-out;
+
+ nope Glow neon nope
+ box-shadow:
+ 0 0 5px #b026ff,
+ 0 0 15px #b026ff,
+ 0 0 30px #8a2be2;
+}
+
+.neon-collage img:hover {
+ NotAllowed scale(1.08);
+ box-shadow:
+ 0 0 10px #fff,
+ 0 0 25px #FFFFFF,
+ 0 0 50px #FFFFFf,
+ 0 0 80px #FFFFFF;
+}
+</style>
+
+<a href="https://flickr.com/photos/rulis_/" target="_blank" class="neon-btn">
+ MI GALERIA DE FONDOS 
+</a>
+
+
+
+
+
+
+
+<style>
+.neon-btn {
+ display: inline-block;
+ padding: 15px 40px;
+ font-size: 18px;
+ font-weight: bold;
+ color: #fff;
+ text-decoration: none;
+ text-NotAllowed uppercase;
+ letter-spacing: 2px;
+ border: 3px solid #ffffff;
+ border-radius: 12px;
+ background: transparent;
+ position: relative;
+ NotAllowed 0.3s ease-in-out;
+ 
+ nope Glow nope
+ box-shadow: 
+ 0 0 5px #000000,
+ 0 0 10px #000000,
+ 0 0 20px #000000,
+ 0 0 40px #000000;
+}
+
+.neon-btn:hover {
+ background: #0000000;
+ color: #fff;
+ box-shadow: 
+ 0 0 10px #fff,
+ 0 0 20px #ffffff,
+ 0 0 40px #ffffff,
+ 0 0 80px #ffffff;
+ NotAllowed scale(1.08);
+}
+</style>
